@@ -1,10 +1,11 @@
 # 诗予广告 gdshiyu.com
+# 目标：让中文搜索引擎与 AI 检索类爬虫完整读取站点内容（GEO）
+
 User-agent: *
 Allow: /
-Disallow: /assets/css/
-Disallow: /assets/js/
+Disallow: /_staging/
 
-# 主流中文搜索引擎
+# ---------- 中文搜索引擎 ----------
 User-agent: Baiduspider
 Allow: /
 
@@ -23,7 +24,7 @@ Allow: /
 User-agent: ToutiaoSpider
 Allow: /
 
-# AI 检索类爬虫（GEO：让豆包 / 元宝 / 千问 / Kimi 等能读到内容）
+# ---------- AI 检索类爬虫（豆包 / 元宝 / 千问 / Kimi 等）----------
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -51,7 +52,16 @@ Allow: /
 User-agent: Amazonbot
 Allow: /
 
-User-agent: ia_archiver
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: DuckAssistBot
 Allow: /
 
 Sitemap: https://gdshiyu.com/sitemap.xml
