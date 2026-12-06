@@ -15,11 +15,11 @@
 ## 核心页面
 
 - [首页](https://gdshiyu.com/)：公司与产品总览
-- [产品中心](https://gdshiyu.com/products.html)：六大类背景板产品与下单须知
-- [婚礼背景板详情](https://gdshiyu.com/product-detail.html)：规格、材质、工艺与服务边界
-- [常见问题](https://gdshiyu.com/faq.html)：材质区别、尺寸、交期、包装、起订量等 8 个问题
-- [关于我们](https://gdshiyu.com/about.html)：工厂设备、产能与服务承诺
-- [联系我们](https://gdshiyu.com/contact.html)：联系方式与在线询价表单
+- [产品中心](https://gdshiyu.com/products)：六大类背景板产品与下单须知
+- [婚礼背景板详情](https://gdshiyu.com/product-detail)：规格、材质、工艺与服务边界
+- [常见问题](https://gdshiyu.com/faq)：材质区别、尺寸、交期、包装、起订量等 8 个问题
+- [关于我们](https://gdshiyu.com/about)：工厂设备、产能与服务承诺
+- [联系我们](https://gdshiyu.com/contact)：联系方式与在线询价表单
 
 ## 说明
 
