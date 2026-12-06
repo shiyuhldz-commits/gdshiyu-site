@@ -370,3 +370,16 @@ p { margin: 0; }
   .field-row { grid-template-columns: 1fr; }
   .scope-list { grid-template-columns: 1fr; }
 }
+
+/* ---------- 工厂实拍图集 ---------- */
+.factory-gallery { margin-top: 36px; display: flex; flex-direction: column; gap: 22px; }
+.fg-item {
+  margin: 0; border-radius: var(--radius); overflow: hidden;
+  background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+}
+.fg-item img { width: 100%; height: auto; display: block; }
+
+@media (max-width: 640px) {
+  .factory-gallery { margin-top: 24px; gap: 14px; }
+  .fg-item { border-radius: var(--radius-sm); }
+}
