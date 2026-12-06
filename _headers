@@ -1,0 +1,27 @@
+# Cloudflare Pages 响应头规则
+# 说明：不依赖 Cloudflare 面板，随代码部署生效，可随时回退
+# HSTS 采用 180 天、不做 preload —— 保留撤回余地
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=()
+  Strict-Transport-Security: max-age=15552000; includeSubDomains
+  Cross-Origin-Opener-Policy: same-origin
+
+# 静态资源：1 小时强缓存 + 后台校验，兼顾换图生效速度
+/assets/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+# HTML 始终回源校验，保证改稿即时可见
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+# 验证文件与站点地图不被缓存干扰
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+/robots.txt
+  Cache-Control: public, max-age=3600
+/llms.txt
+  Cache-Control: public, max-age=3600
