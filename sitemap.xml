@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gdshiyu.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -11,31 +11,31 @@
       <image:title>香槟金婚礼背景板定制案例</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://gdshiyu.com/assets/images/factory/factory-about-cn.webp</image:loc>
+      <image:loc>https://gdshiyu.com/assets/images/factory/factory-about-cn-v3.webp</image:loc>
       <image:title>诗予广告工厂简介与工厂直供、设计多样、工艺精湛、品质稳定等核心优势</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://gdshiyu.com/assets/images/factory/custom-process-cn.webp</image:loc>
+      <image:loc>https://gdshiyu.com/assets/images/factory/custom-process-cn-v3.webp</image:loc>
       <image:title>泡沫板背景板七步定制流程：询价咨询、设计排版、确认设计、高清打印、异形切割、生产制作、发货交付</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://gdshiyu.com/assets/images/factory/quality-control-cn-v2.webp</image:loc>
+      <image:loc>https://gdshiyu.com/assets/images/factory/quality-control-cn-v3.webp</image:loc>
       <image:title>自建工厂、高产能、先进设备与准时交付四项实力，以及工厂直供、款式丰富、工艺精湛、品质稳定四项承诺</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://gdshiyu.com/assets/images/factory/workshop-cn.webp</image:loc>
+      <image:loc>https://gdshiyu.com/assets/images/factory/workshop-cn-v3.webp</image:loc>
       <image:title>工厂车间与大幅面高清打印设备实拍</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://gdshiyu.com/assets/images/factory/warehouse-cn.webp</image:loc>
+      <image:loc>https://gdshiyu.com/assets/images/factory/warehouse-cn-v3.webp</image:loc>
       <image:title>板材仓库与库存备货实拍，常规板材常备现货</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://gdshiyu.com/assets/images/factory/global-delivery-cn.webp</image:loc>
+      <image:loc>https://gdshiyu.com/assets/images/factory/global-delivery-cn-v3.webp</image:loc>
       <image:title>工厂直供与全球发货，面向零售门店、电商平台、跨境贸易与品牌 OEM 定制客户</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://gdshiyu.com/assets/images/factory/cross-border-cn-v2.webp</image:loc>
+      <image:loc>https://gdshiyu.com/assets/images/factory/cross-border-cn-v3.webp</image:loc>
       <image:title>跨境多平台供货：速卖通、Wish、eBay、亚马逊、乐天、Shopee、淘宝、天猫、京东、拼多多、TikTok、微信</image:title>
     </image:image>
     <image:image>
@@ -61,7 +61,7 @@
   </url>
   <url>
     <loc>https://gdshiyu.com/products</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -91,7 +91,7 @@
   </url>
   <url>
     <loc>https://gdshiyu.com/product-detail</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -113,13 +113,13 @@
   </url>
   <url>
     <loc>https://gdshiyu.com/faq</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://gdshiyu.com/about</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
@@ -129,7 +129,7 @@
   </url>
   <url>
     <loc>https://gdshiyu.com/contact</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
