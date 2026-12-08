@@ -370,9 +370,11 @@ p { margin: 0; }
   .hero-inner { padding: 44px 20px 32px; width: 100%; max-width: none; }
   .hero-tag { font-size: 11px; padding: 5px 12px; margin-bottom: 12px; letter-spacing: .12em; }
   .hero h1 { font-size: clamp(28px, 7.5vw, 36px); line-height: 1.22; margin-bottom: 10px; }
-  .hero-desc { font-size: 13px; line-height: 1.65; margin-bottom: 16px; max-width: none; }
+  .hero-desc { font-size: 13px; line-height: 1.65; margin-bottom: 16px; max-width: none; text-shadow: 0 1px 3px rgba(0, 0, 0, .55); }
   .hero-actions { gap: 10px; }
   .hero-actions .btn { height: 44px; padding: 0 18px; font-size: 13.5px; flex: 1; }
+  /* 手机端按钮加实底，避免背景图花纹透出干扰文字 */
+  .hero-actions .btn-ghost { background: rgba(42, 32, 22, .55); border-color: rgba(255, 255, 255, .6); }
   .hero-stats {
     grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 18px; padding-top: 14px;
   }
@@ -410,8 +412,24 @@ p { margin: 0; }
   background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm);
 }
 .fg-item img { width: 100%; height: auto; display: block; }
+.fg-item picture { display: block; }
+.fg-caption { display: none; }
 
 @media (max-width: 640px) {
-  .factory-gallery { margin-top: 24px; gap: 14px; }
+  .factory-gallery { margin-top: 24px; gap: 16px; }
   .fg-item { border-radius: var(--radius-sm); }
+  /* 手机端：图在上、原生文字在下，替代海报内糊掉的小字 */
+  .fg-caption {
+    display: block; padding: 14px 16px 16px;
+    border-top: 1px solid var(--line);
+  }
+  .fg-caption strong {
+    display: block; font-size: 15px; color: var(--brown);
+    margin-bottom: 5px; letter-spacing: .02em;
+  }
+  .fg-caption span {
+    display: block; font-size: 13px; line-height: 1.6; color: var(--ink-soft);
+  }
+  /* 手机端实拍图统一裁成 4:3，画面干净利落 */
+  .fg-item picture img { aspect-ratio: 4 / 3; object-fit: cover; }
 }
