@@ -251,16 +251,16 @@ p { margin: 0; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 40px; }
 .footer-brand .brand-name { color: #fff; }
 .footer-brand p { font-size: 13px; line-height: 1.9; margin-top: 14px; color: rgba(255, 255, 255, .6); }
-.footer-col h4 { font-size: 14px; color: #fff; margin-bottom: 16px; letter-spacing: .08em; }
+.footer-col h3 { font-size: 14px; color: #fff; margin-bottom: 16px; letter-spacing: .08em; }
 .footer-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .footer-col a, .footer-col li { font-size: 13px; color: rgba(255, 255, 255, .62); }
 .footer-col a:hover { color: var(--champagne); }
 .footer-legal {
   margin-top: 46px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, .12);
   display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between;
-  font-size: 12.5px; color: rgba(255, 255, 255, .45);
+  font-size: 12.5px; color: rgba(255, 255, 255, .58);
 }
-.footer-legal a { color: rgba(255, 255, 255, .55); }
+.footer-legal a { color: rgba(255, 255, 255, .72); }
 .footer-legal a:hover { color: var(--champagne); }
 
 /* ---------- 内页头部 ---------- */
