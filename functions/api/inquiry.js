@@ -22,6 +22,38 @@ const json = (body, status = 200) =>
 
 const clip = (v, max) => String(v == null ? '' : v).trim().slice(0, max);
 
+/** 只允许本站页面发起，挡掉直接 curl/脚本刷接口 */
+const ALLOWED_ORIGINS = [
+  'https://gdshiyu.com',
+  'https://www.gdshiyu.com',
+];
+function fromOurSite(request) {
+  const origin = request.headers.get('Origin') || '';
+  const referer = request.headers.get('Referer') || '';
+  const ok = (u) =>
+    ALLOWED_ORIGINS.includes(u) ||
+    /^https:\/\/[a-z0-9-]+\.gdshiyu-site\.pages\.dev$/.test(u);
+  if (origin) return ok(origin);
+  if (referer) {
+    try { return ok(new URL(referer).origin); } catch (e) { return false; }
+  }
+  return false;
+}
+
+/** 同 IP 60 秒只放行一次；KV 未绑定时不阻断（fail open，避免误伤真实客户） */
+async function rateLimited(env, ip) {
+  const kv = env.INQUIRY_KV;
+  if (!kv || !ip) return false;
+  const key = `rl:${ip}`;
+  try {
+    if (await kv.get(key)) return true;
+    await kv.put(key, String(Date.now()), { expirationTtl: 60 });
+    return false;
+  } catch (e) {
+    return false;
+  }
+}
+
 async function dingSign(secret, timestamp) {
   const enc = new TextEncoder();
   const key = await crypto.subtle.importKey(
@@ -32,6 +64,10 @@ async function dingSign(secret, timestamp) {
 }
 
 export async function onRequestPost({ request, env }) {
+  if (!fromOurSite(request)) {
+    return json({ ok: false, error: '来源校验未通过' }, 403);
+  }
+
   let data;
   try {
     data = await request.json();
@@ -54,6 +90,11 @@ export async function onRequestPost({ request, env }) {
   const webhook = env.DINGTALK_WEBHOOK;
   if (!webhook) {
     return json({ ok: false, error: '后端未配置钉钉机器人，请直接致电 136-9042-2446' }, 503);
+  }
+
+  const ip0 = request.headers.get('CF-Connecting-IP') || '';
+  if (await rateLimited(env, ip0)) {
+    return json({ ok: false, error: '60 秒内已提交过一次，请稍后再试，急单直接致电 136-9042-2446' }, 429);
   }
 
   let url = webhook;
