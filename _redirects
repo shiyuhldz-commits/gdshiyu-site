@@ -1,3 +1,1 @@
-# Cloudflare Pages 重写规则（200 = 内部改写，URL 不变）
-# 头条搜索站点验证要求 /ByteDanceVerify.html 直接返回 200，而 Pages 默认会 308 去掉 .html
-/ByteDanceVerify.html /ByteDanceVerify 200
+/baidu_verify_codeva-KUNbz6r6XS.html  /baidu-verify-bd  200
