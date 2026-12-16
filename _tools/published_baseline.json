@@ -1,0 +1,22 @@
+{
+  "knowledge_base_id": "ima_kb_6O3UfLmS",
+  "knowledge_base_name": "诗予广告--婚礼",
+  "folder_id": "folder_7533817833195636",
+  "folder_name": "文章",
+  "last_check": "2026-12-16",
+  "note": "media_id 为去重主键。每次检查拉取 folder 内全部文章，凡 media_id 不在 published 数组中的即为新文章，需生成官网页面并上线，随后把新条目追加到 published 并更新 last_check。",
+  "published": [
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_3a2298541e5c760dfe57c1e9b7c5db4f7529439718029889", "kb_title": "企鹅号.docx", "article_title": "草坪婚礼摆三天，KT 板背景板扛不扛得住", "slug": "kt-board-lawn-wedding-outdoor-3days", "date": "2026-12-15"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_148bb9cc8de3f3392b8c82dd090dca7e7529439718029889", "kb_title": "B站--文章12.14发布.docx", "article_title": "美陈物料找工厂还是活动公司？三水这行十几年，说说里头的门道", "slug": "meichen-factory-vs-event-company", "date": "2026-12-14"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_3985124256c0e29ef890844282ab610d7529439718029889", "kb_title": "百度贴吧--文章12.12发布.docx", "article_title": "做婚礼背景板的说几句，KT 板厂家到底怎么挑", "slug": "how-to-choose-kt-board-factory", "date": "2026-12-12"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_f4745358db6729621ca8cb6a15b8c2ae7529439718029889", "kb_title": "抖音--文章12.11发布.docx", "article_title": "婚礼背景板翻车，都在下单那几步", "slug": "wedding-backdrop-pitfalls-ordering", "date": "2026-12-11"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_a4779536a58e1c56b5152c148c881ffb7529439718029889", "kb_title": "知乎--文章12.10发布.docx", "article_title": "儿童派对、求婚、年会：三种背景板的钱该往哪花", "slug": "children-party-proposal-annual-budget", "date": "2026-12-10"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_ef0f9b2a5fb1d23a32511b43fcd087517529439718029889", "kb_title": "B站--文章12.09发布.docx", "article_title": "KT 板、雪弗板、PVC、亚克力怎么选？一次把四种背景板材料讲明白", "slug": "kt-board-snow-pvc-acrylic-material-guide", "date": "2026-12-09"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_993e38adab5ea3e6ea363cc24aaf708d7529439718029889", "kb_title": "新浪新闻--文章12.08发布.docx", "article_title": "同一块 KT 板，酒店和草坪拍出来为啥差这么多", "slug": "kt-board-hotel-vs-lawn-photography", "date": "2026-12-08"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_821ef2ba358d83c0e9e13a8d86c892587529439718029889", "kb_title": "小红书--文章12.07发布.docx", "article_title": "婚礼 KT 板哑光还是亮面？两种场地差别挺大", "slug": "wedding-kt-board-matte-or-gloss-quick", "date": "2026-12-07"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_e47871f082e8701752b7a79a6985448c7529439718029889", "kb_title": "微信公众号--文章12.05发布.docx", "article_title": "KT 板哑光还是亮面，酒店和草坪是两套答法", "slug": "kt-board-matte-gloss-hotel-vs-lawn", "date": "2026-12-05"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_511672fab7d4b866ab93e02dfc0005187529439718029889", "kb_title": "B站--文章12.04发布.docx", "article_title": "1000 块办 10 桌婚礼，KT 板只做迎宾牌和签到区够不够？", "slug": "1000-yuan-10-table-wedding-kt-board-plan", "date": "2026-12-04"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_4da6decca512eb731894207c7b31af6b7529439718029889", "kb_title": "网易新闻--文章12.03发布.docx", "article_title": "同是婚礼 KT 板，淘宝定做和佛山工厂差在哪", "slug": "taobao-vs-foshan-factory-wedding-kt-board", "date": "2026-12-03"},
+    {"media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_300297b9d3e3ef38f3c0adca4b5b36877529439718029889", "kb_title": "网易新闻-文章12.02发布.docx", "article_title": "3 米宽背景墙，婚庆包布置和自己找工厂差多少", "slug": "3m-wedding-backdrop-planner-vs-factory", "date": "2026-12-02"}
+  ]
+}
