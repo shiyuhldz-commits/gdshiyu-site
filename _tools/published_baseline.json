@@ -3,7 +3,7 @@
  "knowledge_base_name": "诗予广告--婚礼",
  "folder_id": "folder_7533817833195636",
  "folder_name": "文章",
- "last_check": "2026-12-17",
+ "last_check": "2026-12-19",
  "note": "media_id 为去重主键。每次检查拉取 folder 内全部文章，凡 media_id 不在 published 数组中的即为新文章，需生成官网页面并上线，随后把新条目追加到 published 并更新 last_check。",
  "published": [
   {
@@ -96,6 +96,20 @@
    "article_title": "预算紧办婚礼，这些板可以先不做",
    "slug": "tight-budget-wedding-boards-to-skip",
    "date": "2026-12-17"
+  },
+  {
+   "media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_052c6f47935f915880b882e3e2ba52607529439718029889",
+   "kb_title": "微博--文章12.19发布.docx",
+   "article_title": "婚礼背景板断开发货怎么对位：分块拼接案例",
+   "slug": "wedding-backdrop-split-shipping-alignment",
+   "date": "2026-12-19"
+  },
+  {
+   "media_id": "word_cls1_6befcc3c37d316ed6c138b5959fba64f_240cde2c89fe758a415bf95fb781416d7529439718029889",
+   "kb_title": "抖音--文章12.18发布.docx",
+   "article_title": "婚礼背景板分块拼接怎么对位",
+   "slug": "wedding-backdrop-panel-splice-alignment",
+   "date": "2026-12-18"
   }
  ]
 }
